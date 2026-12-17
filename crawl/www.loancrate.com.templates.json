@@ -1,0 +1,942 @@
+{
+  "tool": "suite-builder",
+  "kind": "templates",
+  "version": 2,
+  "startUrl": "https://www.loancrate.com/",
+  "origin": "https://www.loancrate.com",
+  "pagesRead": 33,
+  "menu": [
+    {
+      "to": "https://www.loancrate.com/blog",
+      "href": "/blog",
+      "text": "Resources",
+      "region": "header",
+      "seenOn": "https://www.loancrate.com/",
+      "template": "blog"
+    },
+    {
+      "to": "https://www.loancrate.com/pricing",
+      "href": "/pricing",
+      "text": "Pricing",
+      "region": "header",
+      "seenOn": "https://www.loancrate.com/",
+      "template": "item"
+    },
+    {
+      "to": "https://www.loancrate.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "region": "header",
+      "seenOn": "https://www.loancrate.com/",
+      "template": "careers"
+    },
+    {
+      "to": "https://www.loancrate.com/about",
+      "href": "/about",
+      "text": "About",
+      "region": "header",
+      "seenOn": "https://www.loancrate.com/",
+      "template": "about"
+    },
+    {
+      "to": "https://www.loancrate.com/demo",
+      "href": "/demo",
+      "text": "Book Demo",
+      "region": "header",
+      "seenOn": "https://www.loancrate.com/",
+      "template": "item"
+    },
+    {
+      "to": "https://www.loancrate.com/privacy/",
+      "href": "/privacy/",
+      "text": "Privacy Policy",
+      "region": "footer",
+      "seenOn": "https://www.loancrate.com/",
+      "template": "privacy"
+    },
+    {
+      "to": "https://www.loancrate.com/",
+      "href": "/",
+      "text": "Loancrate",
+      "region": "header",
+      "seenOn": "https://www.loancrate.com/privacy/",
+      "template": "home"
+    }
+  ],
+  "templates": [
+    {
+      "id": "home",
+      "name": "HomePage",
+      "urlPatterns": [
+        "/"
+      ],
+      "pages": [
+        "https://www.loancrate.com/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Loancrate",
+      "sharedHeadings": [
+        "Automate the work behind every mortgage.",
+        "Documents checked on arrival.",
+        "Self-organizing documents.",
+        "Conditions that add themselves.",
+        "Automate any action.",
+        "Questions, answered.",
+        "See what modern lending looks like",
+        "Product",
+        "Resources",
+        "Connect"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 1,
+          "example": {
+            "from": "https://www.loancrate.com/",
+            "to": "https://www.loancrate.com/blog/automated-appraisal-review-mortgage-ai/",
+            "href": "/blog/automated-appraisal-review-mortgage-ai/",
+            "text": "New Automated Appraisal Review"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "expander",
+          "words": [
+            "What is Loancrate?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='What is Loancrate?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How does Loancrate help my operations teams?"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'How does Loancrate help my operations')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Why should I trust Loancrate's AI?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()=\"Why should I trust Loancrate's AI?\"]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Can Loancrate integrate with other systems?"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Can Loancrate integrate with other')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Is Loancrate configurable to meet our specific needs?"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Is Loancrate configurable to meet our')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How does Loancrate ensure compliance?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How does Loancrate ensure compliance?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How does Loancrate keep our data secure?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How does Loancrate keep our data secure?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "What kind of automation does Loancrate offer?"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'What kind of automation does Loancrate')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Can Loancrate improve collaboration within my team?"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Can Loancrate improve collaboration')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Is Loancrate a cloud-based system?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Is Loancrate a cloud-based system?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How does Loancrate ensure data security?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How does Loancrate ensure data security?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How does Loancrate protect against unauthorized access?"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'How does Loancrate protect against')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Is Loancrate compliant with industry security standards?"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Is Loancrate compliant with industry')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Does Loancrate make decisions on loan applications with AI?"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Does Loancrate make decisions on loan')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How can I get started with Loancrate?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How can I get started with Loancrate?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/"
+        }
+      ],
+      "why": {
+        "rule": "start-page",
+        "says": "the start page: always a page type of its own, since every test starts there"
+      }
+    },
+    {
+      "id": "privacy",
+      "name": "PrivacyPage",
+      "urlPatterns": [
+        "/privacy/"
+      ],
+      "pages": [
+        "https://www.loancrate.com/privacy/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Privacy Policy | Loancrate",
+      "sharedHeadings": [
+        "Privacy Policy",
+        "Website and borrower portals",
+        "Mobile app",
+        "See what modern lending looks like",
+        "Product",
+        "Resources",
+        "Connect"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "privacy-mobile",
+          "count": 1,
+          "example": {
+            "from": "https://www.loancrate.com/privacy/",
+            "to": "https://www.loancrate.com/privacy/mobile/",
+            "href": "/privacy/mobile/",
+            "text": "Mobile app Covers the Loancrate app for iOS and Android, used by lender staff. …"
+          }
+        },
+        {
+          "template": "privacy-web",
+          "count": 1,
+          "example": {
+            "from": "https://www.loancrate.com/privacy/",
+            "to": "https://www.loancrate.com/privacy/web/",
+            "href": "/privacy/web/",
+            "text": "Website and borrower portals Covers loancrate.com, the Loancrate platform, borr…"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /about, shares 47% of its layout and 44% of its headings)"
+      }
+    },
+    {
+      "id": "careers",
+      "name": "CareersPage",
+      "urlPatterns": [
+        "/careers"
+      ],
+      "pages": [
+        "https://www.loancrate.com/careers"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Careers | Loancrate",
+      "sharedHeadings": [
+        "Build the future of modern lending.",
+        "Engineering",
+        "Senior Software Engineer - Full Stack",
+        "Senior Software Engineer - Platform",
+        "Senior Software Engineer - Design",
+        "Senior Software Engineer - Security",
+        "QA Engineer - Mortgage",
+        "Engineering Manager",
+        "Design",
+        "Senior Product Designer",
+        "Product",
+        "Senior Technical Product Manager",
+        "Customer Success",
+        "Implementation Lead",
+        "Implementation Consultant",
+        "Operations",
+        "Junior Recruiter",
+        "See what modern lending looks like",
+        "Resources",
+        "Connect"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /pricing, shares 52% of its layout and 17% of its headings)"
+      }
+    },
+    {
+      "id": "blog",
+      "name": "BlogPage",
+      "urlPatterns": [
+        "/blog"
+      ],
+      "pages": [
+        "https://www.loancrate.com/blog"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Blog | Loancrate",
+      "sharedHeadings": [
+        "Ideas for modern lending.",
+        "Beyond the Appraisal Checklist",
+        "Automating the 'Stare and Compare'",
+        "See what modern lending looks like",
+        "Product",
+        "Resources",
+        "Connect"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 15,
+          "example": {
+            "from": "https://www.loancrate.com/blog",
+            "to": "https://www.loancrate.com/blog/automated-appraisal-review-mortgage-ai/",
+            "href": "/blog/automated-appraisal-review-mortgage-ai/",
+            "text": "Beyond the Appraisal Checklist"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "View all resources"
+          ],
+          "region": "main",
+          "xpath": "//button[@id='view-all-btn']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/blog"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /about, shares 45% of its layout and 44% of its headings)"
+      }
+    },
+    {
+      "id": "item",
+      "name": "ItemPage",
+      "urlPatterns": [
+        "/*"
+      ],
+      "pages": [
+        "https://www.loancrate.com/pricing",
+        "https://www.loancrate.com/demo"
+      ],
+      "repeated": true,
+      "knownUrls": 2,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Name",
+        "Work Email",
+        "Company",
+        "Product",
+        "Resources",
+        "Connect"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "Name",
+            "John Doe"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='name']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.loancrate.com/pricing"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Work Email",
+            "john@company.com",
+            "email"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='email']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.loancrate.com/pricing"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company",
+            "Acme Inc."
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='company']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://www.loancrate.com/pricing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get a Quote"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Get a Quote']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/pricing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.loancrate.com/demo"
+        }
+      ],
+      "why": {
+        "rule": "family-by-evidence",
+        "says": "its 2 pages read look alike (layout 85% the same, headings 67%), and every page shows the heading \"Name\"; joined by: the headings agree, with some layout shared (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "headings-agree",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "about",
+      "name": "AboutPage",
+      "urlPatterns": [
+        "/about"
+      ],
+      "pages": [
+        "https://www.loancrate.com/about"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "About | Loancrate",
+      "sharedHeadings": [
+        "We automate the work behind every mortgage.",
+        "Meet the team behind Loancrate.",
+        "See what modern lending looks like",
+        "Product",
+        "Resources",
+        "Connect"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /pricing, shares 58% of its layout and 40% of its headings)"
+      }
+    },
+    {
+      "id": "blog-post",
+      "name": "BlogPostPage",
+      "urlPatterns": [
+        "/blog/*"
+      ],
+      "pages": [
+        "https://www.loancrate.com/blog/auto-qc-loancrate/",
+        "https://www.loancrate.com/blog/pipeline-visibility/",
+        "https://www.loancrate.com/blog/semantic-firewall-mortgage-fraud-ai/",
+        "https://www.loancrate.com/blog/roi-underwriting-tools/",
+        "https://www.loancrate.com/blog/accelerating-mortgage-condition-clearing-ai/",
+        "https://www.loancrate.com/blog/ai-income-calculation-mortgage/",
+        "https://www.loancrate.com/blog/the-adoption-gap-mortgage/",
+        "https://www.loancrate.com/blog/scaling-without-headcount-mortgage-operations/",
+        "https://www.loancrate.com/blog/automated-appraisal-review-mortgage-ai/",
+        "https://www.loancrate.com/blog/the-case-for-progressive-automation/",
+        "https://www.loancrate.com/blog/10-manual-tasks/",
+        "https://www.loancrate.com/blog/ai-mortgage-asset-verification/",
+        "https://www.loancrate.com/blog/post-closing-automation/",
+        "https://www.loancrate.com/blog/continuous-compliance-ai-mortgage-operations/",
+        "https://www.loancrate.com/blog/mortgage-tech-debt-crisis/",
+        "https://www.loancrate.com/blog/agentic-ai-mortgage-operations/",
+        "https://www.loancrate.com/blog/mortgage-due-diligence-ai-automation/",
+        "https://www.loancrate.com/blog/mortgage-data-integrity-secondary-market/",
+        "https://www.loancrate.com/blog/structured-data-mortgage/",
+        "https://www.loancrate.com/blog/ai-mortgage-repurchase-risk-mitigation/",
+        "https://www.loancrate.com/blog/toggle-tax-unified-data-fabric-mortgage/",
+        "https://www.loancrate.com/blog/automated-underwriting-stare-and-compare/",
+        "https://www.loancrate.com/blog/the-story-of-loancrate/",
+        "https://www.loancrate.com/blog/explainable-ai-mortgage-underwriting/"
+      ],
+      "repeated": true,
+      "knownUrls": 24,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "See what modern lending looks like",
+        "Product",
+        "Resources",
+        "Connect"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 109,
+          "example": {
+            "from": "https://www.loancrate.com/blog/auto-qc-loancrate/",
+            "to": "https://www.loancrate.com/blog/roi-underwriting-tools/",
+            "href": "/blog/roi-underwriting-tools/",
+            "text": "The Hidden ROI of Better Underwriting Tools May 28, 2025"
+          }
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 24 pages read look alike (layout 92% the same, headings 18%) and share the address pattern /blog/*; joined by: the layouts agree, with some headings shared (163 comparisons); a listing: nearly the same layout, in one folder pattern (101 comparisons); 12 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 163
+          },
+          {
+            "rule": "listing-folder",
+            "pairs": 101
+          }
+        ],
+        "apart": 12
+      }
+    },
+    {
+      "id": "privacy-mobile",
+      "name": "PrivacyMobilePage",
+      "urlPatterns": [
+        "/privacy/mobile/"
+      ],
+      "pages": [
+        "https://www.loancrate.com/privacy/mobile/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Loancrate Mobile App Privacy Policy | Loancrate",
+      "sharedHeadings": [
+        "Loancrate App Privacy Policy",
+        "1. Introduction and scope",
+        "2. Information we collect",
+        "Category",
+        "What it includes",
+        "Role",
+        "App Store label",
+        "3. How we collect information",
+        "4. How we use information",
+        "Purpose",
+        "Data used",
+        "App Store purpose",
+        "5. How we share information",
+        "6. Third-party SDKs and service providers",
+        "Provider",
+        "What it does",
+        "What it receives",
+        "Where data is held",
+        "7. Device permissions and features",
+        "Permission",
+        "Why the App asks",
+        "What happens if you decline",
+        "8. Tracking and advertising",
+        "9. Data retention and deletion",
+        "How long we keep it",
+        "Why",
+        "10. Your rights and choices",
+        "11. U.S. state privacy rights",
+        "CCPA category",
+        "Collected",
+        "Source",
+        "Disclosed to",
+        "12. Security",
+        "13. Children’s privacy",
+        "14. International users and data transfers",
+        "15. Changes to this Policy",
+        "16. Contact us",
+        "See what modern lending looks like",
+        "Product",
+        "Resources",
+        "Connect"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "privacy-web",
+          "count": 1,
+          "example": {
+            "from": "https://www.loancrate.com/privacy/mobile/",
+            "to": "https://www.loancrate.com/privacy/web/",
+            "href": "/privacy/web/",
+            "text": "Privacy Policy"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /privacy/web/, shares 74% of its layout and 6% of its headings)"
+      }
+    },
+    {
+      "id": "privacy-web",
+      "name": "PrivacyWebPage",
+      "urlPatterns": [
+        "/privacy/web/"
+      ],
+      "pages": [
+        "https://www.loancrate.com/privacy/web/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Privacy Policy | Loancrate",
+      "sharedHeadings": [
+        "Privacy Policy",
+        "Table of Contents",
+        "1. Overview and Scope",
+        "1.1 Overview",
+        "1.2 Scope",
+        "2. Roles and Responsibilities",
+        "3. Personal Information",
+        "4. Collection of Information",
+        "4.1 Passive Information Collection",
+        "4.2 Collection of Voluntarily Provided Information",
+        "4.3 Information from Other Sources",
+        "5. Use of Personal Information",
+        "6. Disclosure of Personal Information",
+        "7. Choice",
+        "8. Links",
+        "9. Children",
+        "10. International Visitors",
+        "11. Security",
+        "12. Updates to this Policy",
+        "13. Contacting Us",
+        "14. Policy Administration",
+        "14.1 Ownership and Review",
+        "14.2 Monitoring and Enforcement",
+        "15. Text Messages (SMS)",
+        "See what modern lending looks like",
+        "Product",
+        "Resources",
+        "Connect"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "privacy-mobile",
+          "count": 1,
+          "example": {
+            "from": "https://www.loancrate.com/privacy/web/",
+            "to": "https://www.loancrate.com/privacy/mobile/",
+            "href": "/privacy/mobile/",
+            "text": "Loancrate Mobile App Privacy Policy"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /privacy/mobile/, shares 74% of its layout and 6% of its headings)"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://www.loancrate.com/mortgage-tech-debt-crisis",
+      "reason": "answered 404 (a broken link)"
+    },
+    {
+      "url": "https://www.loancrate.com/the-case-for-progressive-automation",
+      "reason": "answered 404 (a broken link)"
+    },
+    {
+      "url": "https://www.loancrate.com/auto-qc-loancrate",
+      "reason": "answered 404 (a broken link)"
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
+  "brokenLinks": [
+    {
+      "url": "https://www.loancrate.com/mortgage-tech-debt-crisis",
+      "status": 404,
+      "linkedFrom": [
+        "https://www.loancrate.com/blog/post-closing-automation/"
+      ]
+    },
+    {
+      "url": "https://www.loancrate.com/the-case-for-progressive-automation",
+      "status": 404,
+      "linkedFrom": [
+        "https://www.loancrate.com/blog/post-closing-automation/"
+      ]
+    },
+    {
+      "url": "https://www.loancrate.com/auto-qc-loancrate",
+      "status": 404,
+      "linkedFrom": [
+        "https://www.loancrate.com/blog/post-closing-automation/"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "code": "SITE-02",
+      "severity": "major",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "3 broken links: the site links to addresses that answer an error",
+      "where": [
+        {
+          "url": "https://www.loancrate.com/mortgage-tech-debt-crisis",
+          "says": "answered 404; linked from /blog/post-closing-automation/",
+          "link": {
+            "paths": [
+              "/mortgage-tech-debt-crisis"
+            ],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/blog/post-closing-automation/"
+            ],
+            "more": 0,
+            "why": "broken"
+          }
+        },
+        {
+          "url": "https://www.loancrate.com/the-case-for-progressive-automation",
+          "says": "answered 404; linked from /blog/post-closing-automation/",
+          "link": {
+            "paths": [
+              "/the-case-for-progressive-automation"
+            ],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/blog/post-closing-automation/"
+            ],
+            "more": 0,
+            "why": "broken"
+          }
+        },
+        {
+          "url": "https://www.loancrate.com/auto-qc-loancrate",
+          "says": "answered 404; linked from /blog/post-closing-automation/",
+          "link": {
+            "paths": [
+              "/auto-qc-loancrate"
+            ],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/blog/post-closing-automation/"
+            ],
+            "more": 0,
+            "why": "broken"
+          }
+        }
+      ],
+      "why": "A visitor who follows one of these links reaches an error instead of the page promised.",
+      "fix": "Point each link at a page that exists, or bring the page back (or redirect its old address to where it went)."
+    },
+    {
+      "code": "SITE-17",
+      "severity": "minor",
+      "title": "9 pages share a description with pages that differ",
+      "where": [
+        {
+          "url": "https://www.loancrate.com/",
+          "says": "shares `Loancrate is the AI-powered Loan Origination System (LOS)...`"
+        },
+        {
+          "url": "https://www.loancrate.com/privacy/",
+          "says": "shares `Loancrate is the AI-powered Loan Origination System (LOS)...`"
+        },
+        {
+          "url": "https://www.loancrate.com/careers",
+          "says": "shares `Loancrate is the AI-powered Loan Origination System (LOS)...`"
+        },
+        {
+          "url": "https://www.loancrate.com/blog",
+          "says": "shares `Loancrate is the AI-powered Loan Origination System (LOS)...`"
+        },
+        {
+          "url": "https://www.loancrate.com/pricing",
+          "says": "shares `Loancrate is the AI-powered Loan Origination System (LOS)...`"
+        },
+        {
+          "url": "https://www.loancrate.com/about",
+          "says": "shares `Loancrate is the AI-powered Loan Origination System (LOS)...`"
+        },
+        {
+          "url": "https://www.loancrate.com/demo",
+          "says": "shares `Loancrate is the AI-powered Loan Origination System (LOS)...`"
+        },
+        {
+          "url": "https://www.loancrate.com/privacy/mobile/",
+          "says": "shares `Loancrate is the AI-powered Loan Origination System (LOS)...`"
+        },
+        {
+          "url": "https://www.loancrate.com/privacy/web/",
+          "says": "shares `Loancrate is the AI-powered Loan Origination System (LOS)...`"
+        }
+      ],
+      "why": "Search results show the description under the title; without one, the search engine picks a line of the page, often the menu or a cookie notice.",
+      "fix": "Give each page a <meta name=\"description\"> of a sentence or two saying what it offers."
+    },
+    {
+      "code": "SITE-24",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "missing header",
+        "missing headers"
+      ],
+      "title": "3 security headers no page sends: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://www.loancrate.com/",
+          "says": "no page of the site sends Content-Security-Policy (without it, nothing limits which scripts a page may run)"
+        },
+        {
+          "url": "https://www.loancrate.com/",
+          "says": "no page of the site sends X-Frame-Options or frame-ancestors (without it, another site can frame the page to trick a click)"
+        },
+        {
+          "url": "https://www.loancrate.com/",
+          "says": "no page of the site sends X-Content-Type-Options: nosniff (without it, a browser may guess a file's type from its content)"
+        }
+      ],
+      "why": "Each header closes off one way the site could be misused (a downgrade to http, a script slipped in, the site framed in another to trick a click). A missing one is a weaker defence, not a sign the site has been attacked; security reviews ask for them, and each costs a line of server configuration.",
+      "fix": "Add the missing headers in the web server or the CDN (one setting each), starting with Content-Security-Policy."
+    },
+    {
+      "code": "SITE-29",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "address",
+        "addresses"
+      ],
+      "title": "The site publishes no security.txt, the file that tells security researchers whom to contact: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://www.loancrate.com/.well-known/security.txt",
+          "says": "answered 404"
+        }
+      ],
+      "why": "Researchers who find a security problem look for /.well-known/security.txt to know whom to tell (RFC 9116); without it they may not report it, or report it publicly.",
+      "fix": "Publish /.well-known/security.txt with a Contact line (an email address or a form) and an Expires line."
+    }
+  ]
+}

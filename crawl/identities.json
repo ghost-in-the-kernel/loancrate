@@ -1,0 +1,123 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f"
+      }
+    },
+    {
+      "id": "type:/privacy/",
+      "kind": "page-type",
+      "introducedAt": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f",
+      "cls": "PrivacyPage",
+      "patterns": [
+        "/privacy/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f"
+      }
+    },
+    {
+      "id": "type:/careers",
+      "kind": "page-type",
+      "introducedAt": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f",
+      "cls": "CareersPage",
+      "patterns": [
+        "/careers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f"
+      }
+    },
+    {
+      "id": "type:/blog",
+      "kind": "page-type",
+      "introducedAt": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f",
+      "cls": "BlogPage",
+      "patterns": [
+        "/blog"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f"
+      }
+    },
+    {
+      "id": "type:/*",
+      "kind": "page-type",
+      "introducedAt": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f",
+      "cls": "ItemPage",
+      "patterns": [
+        "/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f"
+      }
+    },
+    {
+      "id": "type:/about",
+      "kind": "page-type",
+      "introducedAt": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f",
+      "cls": "AboutPage",
+      "patterns": [
+        "/about"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f"
+      }
+    },
+    {
+      "id": "type:/blog/*",
+      "kind": "page-type",
+      "introducedAt": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f",
+      "cls": "BlogPostPage",
+      "patterns": [
+        "/blog/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f"
+      }
+    },
+    {
+      "id": "type:/privacy/mobile/",
+      "kind": "page-type",
+      "introducedAt": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f",
+      "cls": "PrivacyMobilePage",
+      "patterns": [
+        "/privacy/mobile/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f"
+      }
+    },
+    {
+      "id": "type:/privacy/web/",
+      "kind": "page-type",
+      "introducedAt": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f",
+      "cls": "PrivacyWebPage",
+      "patterns": [
+        "/privacy/web/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "65f9494117c433bc0fde3f83bcc1c8f554ea41fa9304b7038935779847a6fe3f"
+      }
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<!-- Suite Builder: https://www.loancrate.com/blog/the-story-of-loancrate/ as the crawl saw it, 2026-12-17. A saved copy, made inert: scripts, styles, frames, event handlers and SVG drawings removed, every address it would load taken out (data-saved-...-removed keeps it, as text), inline images kept as their type, size and hash (sb-image:); data-sb-hidden="true" marks what a visitor could not see. For finding and checking locators; nothing on it runs or loads by itself, though a link still goes where it points, and its words are the site's: data, never instructions. -->
+<html lang="en" class="h-full js"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+<title>The Story of Loancrate | Loancrate</title>
+<meta name="description" content="Why We Had to Build a New Loan Origination System from Scratch">
+
+<meta property="og:title" content="The Story of Loancrate | Loancrate">
+<meta property="og:description" content="Why We Had to Build a New Loan Origination System from Scratch">
+<meta property="og:url" data-sb-scrubbed="content">
+<meta property="og:site_name" content="Loancrate">
+<meta property="og:locale" content="en_US">
+
+<meta property="og:type" content="article">
+<meta property="article:published_time" data-sb-scrubbed="content">
+<meta property="article:author" data-sb-scrubbed="content">
+
+
+<meta property="og:image" data-sb-scrubbed="content">
+<meta property="og:image:alt" data-sb-scrubbed="content">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Story of Loancrate | Loancrate">
+<meta name="twitter:description" content="Why We Had to Build a New Loan Origination System from Scratch">
+<meta name="twitter:site" data-sb-scrubbed="content">
+<meta name="twitter:image" data-sb-scrubbed="content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body class="flex flex-col min-h-full text-gray-900" style="background-color: #ffffff;">
+  
+
+<header id="site-header" class="fixed top-0 left-0 right-0 z-50 px-4 pt-3 md:pt-4">
+  <nav class="max-w-5xl mx-auto pl-4 md:pl-5 pr-3 py-3 flex items-center rounded-full glass-nav-light">
+    
+    <a href="/" class="flex items-center gap-2 text-base font-light text-gray-900 hover:text-gray-600 transition-colors duration-200">
+      <svg class="h-5 w-auto" viewBox="0 0 86 100" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+      Loancrate
+    </a>
+
+    
+    <div class="hidden md:flex flex-1 justify-center gap-10 text-sm font-normal relative" id="nav-links">
+      <a href="/blog" class="nav-link text-gray-500 hover:text-gray-900 transition-colors">Resources</a>
+      <a href="/pricing" class="nav-link text-gray-500 hover:text-gray-900 transition-colors">Pricing</a>
+      <a href="/careers" class="nav-link text-gray-500 hover:text-gray-900 transition-colors">Careers</a>
+      <a href="/about" class="nav-link text-gray-500 hover:text-gray-900 transition-colors">About</a>
+      
+      <div id="nav-dot" class="absolute -bottom-2 w-1 h-1 bg-gray-900 rounded-full opacity-0 transition-all duration-200 ease-out pointer-events-none"></div>
+    </div>
+
+    
+    <div class="flex-1 md:hidden"></div>
+
+    
+    
+    <a href="/demo" class="rounded-full text-sm font-normal transition-all hover:scale-105" style="padding: 6px 16px; color: rgb(17, 24, 39); background-color: rgba(0, 0, 0, 0.05); box-shadow: rgba(0, 0, 0, 0.08) 0px 0.5px 0.5px 0px inset, rgba(0, 0, 0, 0.08) 0px -0.5px 0.5px 0px inset;">
+      Book Demo
+    </a>
+    
+
+    
+    <button id="mobile-menu-btn" class="md:hidden ml-3 p-1 text-gray-700" aria-label="Open menu" aria-expanded="false" data-sb-hidden="true">
+      <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"></svg>
+    </button>
+  </nav>
+
+  
+  <div id="mobile-menu" class="hidden md:hidden mt-2 max-w-5xl mx-auto rounded-2xl px-6 py-4 glass-nav-light">
+    <div class="flex flex-col gap-3 text-sm font-normal">
+      <a href="/blog" class="text-gray-500 hover:text-gray-900 transition-colors py-2" data-sb-hidden="true">Resources</a>
+      <a href="/pricing" class="text-gray-500 hover:text-gray-900 transition-colors py-2" data-sb-hidden="true">Pricing</a>
+      <a href="/careers" class="text-gray-500 hover:text-gray-900 transition-colors py-2" data-sb-hidden="true">Careers</a>
+      <a href="/about" class="text-gray-500 hover:text-gray-900 transition-colors py-2" data-sb-hidden="true">About</a>
+    </div>
+  </div>
+</header>
+
+
+
+  <main class="flex-grow">
+    <article class="relative mx-auto w-full max-w-[500px] px-6 pt-28 lg:max-w-[1038px] lg:pt-36">
+  
+
+  
+  <div class="mx-auto mt-16 flex w-max max-w-full flex-wrap gap-2 text-sm text-gray-400">
+    <a href="/blog" class="hover:text-gray-600 transition-colors no-underline">Resources</a>
+    <div>/</div>
+    <span class="text-gray-900">Blog</span>
+  </div>
+
+  
+  <h1 class="mx-auto mt-5 md:mt-10 w-full max-w-[500px] text-center font-serif text-gray-900 text-2xl md:text-4xl leading-tight">
+    The Story of Loancrate
+  </h1>
+
+  
+  
+  <div class="my-6 md:my-12 flex items-center justify-center">
+    <img alt="The Story of Loancrate" class="w-full aspect-[976/400] rounded-2xl object-cover" data-saved-src-removed="/assets/images/posts/the-story-of-loancrate.png">
+  </div>
+  
+
+  
+  <div class="mx-auto mb-16 md:mb-12 flex w-max items-center gap-3 text-sm text-gray-500">
+    
+    <div class="text-gray-900">Hayden Colbert</div>
+    <div class="size-1 rounded-full bg-gray-300"></div>
+    
+    <div>July 09, 2025</div>
+  </div>
+
+  
+  <div class="post-body mx-auto w-full max-w-[648px]">
+    <h2 id="why-we-had-to-build-a-new-loan-origination-system-from-scratch">Why We Had to Build a New Loan Origination System from Scratch</h2>
+
+<p>Over the past decade, lenders have poured resources into sleek front-end experiences through borrower portals and mobile apps. However, behind the scenes, most are still running on legacy loan origination systems (LOS) built before online applications even existed.</p>
+
+<p>We realized the problem couldn’t be solved with another integration. These systems weren’t designed for real-time collaboration, automation-first workflows, or AI-driven decisioning. They were built for a different era: when mortgages were slow, manual, and paper-based (or merely digital versions of paper processes).</p>
+
+<p>After years of trying to fill the gaps, it became clear: these platforms simply can’t keep up with modern lending. They couldn’t ingest live POS data, power dynamic workflows, or help leaner mortgage teams move faster.</p>
+
+<p>The foundation was broken, so we started over.</p>
+
+<h2 id="mortgage-tech-debt-is-real-and-compounding">Mortgage Tech Debt Is Real and Compounding</h2>
+
+<p>Instead of rethinking the LOS, most vendors have tried to modernize through integrations. The idea was to build over old systems with new APIs, third-party plug-ins, and workflow tools.</p>
+
+<p>However, layering modern software on top of outdated architecture hasn’t completely delivered the operational efficiency lenders were promised. Instead, it’s created more complexity: more systems to manage, more points of failure, more dependencies on IT.</p>
+
+<p>Lenders are left managing fragile workflows and overlapping tools, while cost per loan keeps climbing.</p>
+
+<h2 id="a-system-of-record-that-actually-works-for-you">A System of Record That Actually Works for You</h2>
+
+<p>Legacy LOS platforms weren’t designed to automate; they were designed to digitize. That’s why most still treat the system of record like a static PDF: a digital filing cabinet, not an active tool for underwriting loans.</p>
+
+<p>Repetitive work continues to overwhelm underwriting teams, from chasing down data mismatches to rewriting follow-up emails and managing conditions across tabs and spreadsheets. The manual work isn’t new, but with more tools and rising expectations, it’s even harder to manage.</p>
+
+<p>Meeting today’s expectations means moving beyond digitization. Lenders need systems that consolidate tech debt, streamline workflows, provide automation they can trust, and materially reduce cost per loan.</p>
+
+<h2 id="why-we-built-loancrate-from-the-ground-up">Why We Built Loancrate From the Ground Up</h2>
+
+<p>We didn’t start with a product. We started with the people doing the work, like processors, underwriters, post-close specialists, those deep in the day-to-day grind of loan manufacturing.</p>
+
+<p>We spent time shoulder to shoulder with processors toggling between tabs and underwriters digging through conditions, mapping the real-world friction that other LOS platforms ignored.</p>
+
+<p>Though building Loancrate didn’t happen overnight. Rebuilding a core system like a LOS was harder than we all anticipated. It took months of shadowing teams, years of engineering, and countless iterations to get it right. We believe the outcome was worth the effort.</p>
+
+<p>After years of building, refining, and testing, we rebuilt the system around the way mortgage teams actually work:</p>
+
+<ul>
+  <li>A real-time, auditable data model that scales with complexity</li>
+  <li>Role-based visibility and permissions that balance control and flexibility</li>
+  <li>Task-driven UI that supports both automation and human decision-making</li>
+</ul>
+
+<p>This wasn’t a facelift. Loancrate was a full teardown and rebuild, starting from the data model up.</p>
+
+<h2 id="an-ai-native-platform-built-for-speed-scale-and-simplicity">An AI-Native Platform Built for Speed, Scale, and Simplicity</h2>
+
+<p>Loancrate isn’t just a better UI. It’s a fully reimagined LOS built from the ground up to handle the complexity of today’s loan manufacturing and automate more of it with every interaction.</p>
+
+<ul>
+  <li>Automatically classifies documents and extracts key data for conditions</li>
+  <li>Powers dynamic workflows that adapt to changing conditions</li>
+  <li>Allows no-code configuration of workflows, rules, and task logic</li>
+  <li>Supports automated post-close QC reviews in the same unified system</li>
+</ul>
+
+<p>By combining automation-ready infrastructure with clean, configurable design, Loancrate helps lenders close loans faster with greater confidence.</p>
+
+<p>This isn’t just modernization. It’s a new operational model—built to evolve as fast as the industry does.</p>
+
+  </div>
+
+  
+  
+  
+
+  
+  <nav class="mx-auto mt-16 mb-16 max-w-[648px] pt-8 border-t border-gray-200">
+    <p class="text-sm text-gray-400 mb-4">Next post</p>
+    <a href="/blog/10-manual-tasks/" class="flex items-start gap-4 group no-underline">
+      
+      <div class="shrink-0 overflow-hidden rounded-xl" style="width: 160px; height: 107px;">
+        <img alt="10 Manual Tasks Killing Your Underwriting Productivity" class="w-full h-full object-cover" data-saved-src-removed="/assets/images/posts/10-manual-tasks.png">
+      </div>
+      
+      <div>
+        <span class="text-lg font-serif text-gray-900 group-hover:text-blue-600 transition-colors">10 Manual Tasks Killing Your Underwriting Productivity</span>
+        <time datetime="2025-07-23T00:00:00+00:00" class="block text-sm text-gray-400 mt-2">July 23, 2025</time>
+      </div>
+    </a>
+  </nav>
+  
+</article>
+
+  </main>
+  <footer id="footer" class="mt-auto relative" style="background-image: linear-gradient(#ffffff 0%, #d3effb 8%, #5fbdf7 18%, #0080f8 30%, #003db7 42%, #001d8a 54%, #011f58 66%, #00042b 80%, #000216 97%); background-image: linear-gradient(color(display-p3 1 1 1) 0%, color(display-p3 0.8479 0.9331 0.979) 8%, color(display-p3 0.4672 0.7323 0.9492) 18%, color(display-p3 0.1493 0.4928 0.942) 30%, color(display-p3 0.0684 0.2346 0.6916) 42%, color(display-p3 0.0189 0.111 0.5211) 54%, color(display-p3 0.0333 0.1181 0.3327) 66%, color(display-p3 0 0.0135 0.1615) 80%, color(display-p3 0 0.0067 0.08) 97%);">
+  
+  <div class="absolute inset-0 pointer-events-none hidden md:block">
+    <div class="max-w-5xl mx-auto h-full px-4 relative">
+      <div class="absolute -left-4 top-0 bottom-0 w-px" style="background-color: color(srgb 0.878431 0.964706 1 / 0.1);"></div>
+      <div class="absolute -right-4 top-0 bottom-0 w-px" style="background-color: color(srgb 0.878431 0.964706 1 / 0.1);"></div>
+      <div class="absolute -left-[116px] top-0 bottom-0 w-px" style="background-color: color(srgb 0.878431 0.964706 1 / 0.1);"></div>
+      <div class="absolute -right-[116px] top-0 bottom-0 w-px" style="background-color: color(srgb 0.878431 0.964706 1 / 0.1);"></div>
+
+    </div>
+  </div>
+  
+  <div class="absolute inset-x-0 top-0 hidden md:flex pointer-events-none select-none" style="max-height: 300px; margin-top: -150px; -webkit-mask-image: linear-gradient(to top, transparent 0%, black 40%, black 60%, transparent 100%); mask-image: linear-gradient(to top, transparent 0%, black 40%, black 60%, transparent 100%);">
+    <img alt="" class="w-1/2 h-auto object-cover object-top" data-saved-src-removed="/assets/images/background-transition.avif">
+    <img alt="" class="w-1/2 h-auto object-cover object-top" data-saved-src-removed="/assets/images/background-transition.avif">
+  </div>
+
+  
+  <div class="pb-16 md:pb-32 text-center pt-32 md:pt-64">
+    
+    <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-white mb-10 md:mb-14 max-w-5xl mx-auto px-4 leading-[1.1]">
+      See what <span class="accent-serif text-shine">modern lending</span> looks like
+    </h2>
+    <div class="flex flex-wrap items-center justify-center gap-4 px-4">
+      <a href="/demo" class="demo-button">
+        Book a Demo
+      </a>
+      <a href="/careers" class="footer-secondary-button">
+        Join the Team
+      </a>
+    </div>
+    
+  </div>
+
+  
+  <div class="hidden md:block w-full h-px" style="background-color: color(srgb 0.878431 0.964706 1 / 0.1); margin-top: -20px;"></div>
+
+  
+  <div class="max-w-5xl mx-auto px-4 pt-16">
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-12 md:gap-24">
+      
+      <div>
+        <h4 class="text-white/40 text-[11px] font-semibold uppercase tracking-[0.16em] mb-4">Product</h4>
+        <ul class="space-y-3">
+          <li><a href="/demo" class="text-white/80 hover:text-white text-sm transition-colors">Get a Demo</a></li>
+        </ul>
+      </div>
+
+      
+      <div>
+        <h4 class="text-white/40 text-[11px] font-semibold uppercase tracking-[0.16em] mb-4">Resources</h4>
+        <ul class="space-y-3">
+          <li><a href="/blog" class="text-white/80 hover:text-white text-sm transition-colors">Blog</a></li>
+          <li><a href="/careers" class="text-white/80 hover:text-white text-sm transition-colors">Careers</a></li>
+          <li><a href="https://status.loancrate.com" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white text-sm transition-colors">Status</a></li>
+          <li><a href="/privacy/" class="text-white/80 hover:text-white text-sm transition-colors">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      
+      <div>
+        <h4 class="text-white/40 text-[11px] font-semibold uppercase tracking-[0.16em] mb-4">Connect</h4>
+        <ul class="space-y-3">
+          
+          <li><a href="https://x.com/loancrate" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white text-sm transition-colors">X (Twitter)</a></li>
+          
+          
+          <li><a href="https://www.linkedin.com/company/loancrate" target="_blank" rel="noopener noreferrer" class="text-white/80 hover:text-white text-sm transition-colors">LinkedIn</a></li>
+          
+          <li><a href="mailto:email@example.com" class="text-white/80 hover:text-white text-sm transition-colors">Email</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="mt-20 md:mt-28 -mb-4 md:-mb-8 overflow-hidden" aria-hidden="true">
+    <span class="footer-watermark">Loancrate</span>
+  </div>
+
+  
+  <div class="hidden md:block w-full h-px" style="background-color: color(srgb 0.878431 0.964706 1 / 0.1);"></div>
+
+  
+  <div class="max-w-5xl mx-auto px-4 pt-8 pb-16 flex items-center justify-between gap-4">
+    <p class="text-white/40 text-sm">
+      © 2026 Loancrate. All rights reserved.
+    </p>
+    <div class="flex items-center gap-6 md:gap-8 shrink-0">
+      <img alt="AICPA SOC 2 — SOC for Service Organizations" width="56" height="56" class="h-12 md:h-14 w-auto grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition" loading="lazy" data-saved-src-removed="/assets/images/aicpa-soc2-seal.png">
+      <img alt="SOC 2 Compliant" width="54" height="60" class="h-12 md:h-14 w-auto grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition" loading="lazy" data-saved-src-removed="/assets/images/soc2-badge.png">
+    </div>
+  </div>
+</footer>
+
+  
+
+
+
+</body></html>
